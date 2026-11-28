@@ -32,6 +32,9 @@ collections:
   chapters:
     output: true
     permalink: /:collection/:path/
+  lessons:
+    output: true
+    permalink: /chapters/:path/
 
 # Defaults
 defaults:
