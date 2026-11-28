@@ -3,6 +3,7 @@ title: "Conditionals"
 order: 5
 chapter_number: 5
 layout: chapter
+permalink: /chapters/05/
 ---
 
 ## Learning Objectives

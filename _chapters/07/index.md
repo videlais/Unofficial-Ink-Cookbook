@@ -1,7 +1,7 @@
 ---
 title: "Lists"
-order: 9
-chapter_number: 9
+order: 7
+chapter_number: 7
 layout: chapter
 permalink: /chapters/07/
 ---
@@ -24,6 +24,7 @@ By the end of this chapter, you will be able to:
 
 - [Chapter Summary](#chapter-summary)
 - [Learning Objectives](#learning-objectives)
+- [Table of Contents](#table-of-contents)
 - [Introduction](#introduction)
 - [Creating Lists and Understanding State](#creating-lists-and-understanding-state)
 - [Built-in List Functions](#built-in-list-functions)

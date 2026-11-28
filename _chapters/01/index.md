@@ -1,5 +1,5 @@
 ---
-title: "Writing Your First Ink Story"
+title: "Writing Your First ink Story"
 order: 1
 chapter_number: 1
 layout: chapter

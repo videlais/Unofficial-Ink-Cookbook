@@ -11,21 +11,9 @@ In 2021, Dan Cox worked on the first textbook on ink, *Dynamic Story Scripting w
 
 In 2025, work was done to help update the materials for a 2.0 version with interactive examples and notes on advanced patterns.
 
-
 ## View Online
 
 Visit the textbook online at: **[https://videlais.github.io/Unofficial-Ink-Cookbook/](https://videlais.github.io/Unofficial-Ink-Cookbook/)**
-
-## Local Development
-
-This project uses Jekyll with a custom [opentextbook-theme](https://github.com/videlais/opentextbook-theme).
-
-To run locally:
-
-```bash
-bundle install
-bundle exec jekyll serve
-```
 
 ## Table of Contents
 
