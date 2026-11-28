@@ -1,0 +1,24 @@
+source "https://rubygems.org"
+
+# Jekyll
+gem "jekyll", "~> 4.3.0"
+
+# Ruby 3.4+ compatibility - required gems that are no longer included by default
+gem "csv"
+gem "logger"
+gem "base64"
+
+# Syntax highlighting
+gem "rouge", "~> 4.0"
+
+# Jekyll plugins
+group :jekyll_plugins do
+  gem "jekyll-feed", "~> 0.12"
+  gem "jekyll-sitemap"
+  gem "jekyll-seo-tag"
+  gem "jekyll-remote-theme", "~> 0.4.3"
+end
+
+# Lock `http_parser.rb` gem to `v0.6.x` on JRuby builds since newer versions of the gem
+# do not have a Java counterpart.
+gem "http_parser.rb", "~> 0.6.0", :platforms => [:jruby]

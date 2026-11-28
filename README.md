@@ -1,30 +1,24 @@
 # Unofficial Ink Cookbook
 
-Interested in using [Ink](https://www.inklestudios.com/ink/) to make narrative games and other interactive projects? You've come to the right place!
+Interested in using [ink](https://www.inklestudios.com/ink/) to make narrative games and other interactive projects? You've come to the right place!
 
-The *Unofficial Ink Cookbook* is a collaboration between [Dan Cox](https://github.com/videlais) and [Taylor Howard](https://github.com/KentonTaylorHoward) to create a open textbook on GitHub for students and hobbyists alike to learn Ink.
+The *Unofficial ink Cookbook* began as a collaboration between [Dan Cox](https://github.com/videlais) and [Taylor Howard](https://github.com/KentonTaylorHoward) to create an open textbook on GitHub for students and hobbyists alike to learn ink, originally published in 2020.
+
+In 2021, Dan Cox worked on the first textbook on ink, Dynamic Story Scripting with the ink Scripting Language (2021), and Taylor Howard finished his dissertation using ink named Critical Modding: A Design Framework for Exploring Representation in Games (2021).
+
+In 2025, work was done to help update the materials for a 2.0 version with interactive examples and notes on advanced patterns. This was continued in 2026, updating chapters with new examples, breaking chapters into smaller sections, and add content throughout.
 
 ## Table of Contents
 
-- [Introduction](Introduction/index.md)
-- [Chapter 1: Interactive Fiction and Narrative Games](Chapter1/index.md)
-- [Chapter 2: Installing and Using the Inky Editor](Chapter2/index.md)
-- [Chapter 3: Common Terms](Chapter3/index.md)
-- [Chapter 4: Understanding Choices](Chapter4/index.md)
-- [Chapter 5: Managing Project Files](Chapter5/index.md)
-- [Chapter 6: Alternatives](Chapter6/index.md)
-- [Chapter 7: Gather Points](Chapter7/index.md)
-- [Chapter 8: It's All Variable](Chapter8/index.md)
-- [Chapter 9: Knot and Function Parameters](Chapter9/index.md)
-- [Chapter 10: Tunnels and Threads](Chapter10/index.md)
-- [Chapter 11: LIST-ing to a Side](Chapter11/index.md)
-- [Chapter 12: Ink for the Web](Chapter12/index.md)
-- [Chapter 13: JavaScript Story API](Chapter13/index.md)
-- Examples
+Visit the live site to browse all chapters with proper navigation:
+[https://videlais.github.io/Unofficial-Ink-Cookbook/chapters/](https://videlais.github.io/Unofficial-Ink-Cookbook/chapters/)
 
 ## Version
 
-1.0 (May 2020)
+2.0 (October 2025) - Jekyll Edition
+
+- **v2.0** (October 2025): Converted to Jekyll with opentextbook-theme for enhanced accessibility and modern web standards.
+- **v1.0** (May 2020): Original release
 
 ## Contributions and Code of Conduct
 

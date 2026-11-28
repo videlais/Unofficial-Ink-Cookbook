@@ -1,1 +1,16 @@
 .DS_Store
+
+# Jekyll
+_site/
+.sass-cache/
+.jekyll-cache/
+.jekyll-metadata
+vendor/
+Gemfile.lock
+.bundle/
+
+# Node
+node_modules/
+npm-debug.log
+yarn-error.log
+yarn-debug.log
