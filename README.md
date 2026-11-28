@@ -36,7 +36,7 @@ Or view individual chapters:
 - [Chapter 2: Installing and Using the Inky Editor](https://videlais.github.io/Unofficial-Ink-Cookbook/chapters/02/)
 - [Chapter 3: Writing Your First Ink Story](https://videlais.github.io/Unofficial-Ink-Cookbook/chapters/03/)
 - [Chapter 4: Understanding Choices](https://videlais.github.io/Unofficial-Ink-Cookbook/chapters/04/)
-- [Chapter 5: Managing Project Files](https://videlais.github.io/Unofficial-Ink-Cookbook/chapters/05/)
+- [Chapter 5: Conditionals](https://videlais.github.io/Unofficial-Ink-Cookbook/chapters/05/)
 - [Chapter 6: Alternatives](https://videlais.github.io/Unofficial-Ink-Cookbook/chapters/06/)
 - [Chapter 7: Gather Points](https://videlais.github.io/Unofficial-Ink-Cookbook/chapters/07/)
 - [Chapter 8: It's All Variable](https://videlais.github.io/Unofficial-Ink-Cookbook/chapters/08/)

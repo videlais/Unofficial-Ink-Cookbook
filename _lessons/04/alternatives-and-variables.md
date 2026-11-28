@@ -54,4 +54,4 @@ Use a variable when a randomly selected alternative must be remembered and reuse
 **Previous:** [Conditional choices]({{ site.baseurl }}/chapters/04/conditional-choices/)  
 **Chapter topics:** [Chapter 4 topic index]({{ site.baseurl }}/chapters/04/)
   
-**Next:** [Chapter 5: Managing Project Files]({{ site.baseurl }}/chapters/05/index/)
+**Next:** [Chapter 5: Conditionals]({{ site.baseurl }}/chapters/05/)
