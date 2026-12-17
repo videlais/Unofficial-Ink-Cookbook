@@ -5,7 +5,7 @@ title: Home
 
 # Unofficial ink Cookbook
 
-The *Unofficial ink Cookbook* began as a collaboration between [Dan Cox](https://github.com/videlais) and [Taylor Howard](https://github.com/KentonTaylorHoward) to create an open textbook on GitHub for students and hobbyists alike to learn ink. It was originally shared online in early 2020. 
+The *Unofficial ink Cookbook* began as a collaboration between [Dan Cox](https://github.com/videlais) and [Taylor Howard](https://github.com/KentonTaylorHoward) to create an open textbook on GitHub for students and hobbyists alike to learn ink. It was originally shared online in early 2020.
 
 In 2021, Dan Cox worked on the first textbook on ink, *Dynamic Story Scripting with the ink Scripting Language* (2021), and Taylor Howard finished his dissertation using ink named *Critical Modding: A Design Framework for Exploring Representation in Games* (2021).
 
