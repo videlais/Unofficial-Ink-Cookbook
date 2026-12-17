@@ -9,7 +9,7 @@ As we add more weaves to our code, we risk having multiple branches with their o
 
 In ink, we can "collapse" a weave back down to a point. We call this a **gathering point**.
 
-> **Warning** In narrative design, we use the term *combinatorial explosion* to describe how branches can lead to more and more branches, creating seemingly endless choices for a player.
+> **Warning** In narrative design, we use the term *combinatorial explosion* to describe how branches can lead to more and more branches, creating seemingly endless choices for a player to consider and designer to implement. We seek to avoid this problem through "collapsing" branching paths and controlling possibilities.
 
 When a hyphen, `-`, is on a line following a weave, all choices within the weave "gather" to that point.
 
@@ -37,6 +37,10 @@ The emperor nods. "Very good. Now take your treasure and leave."
 %}
 
 Each level of a weave can use its own gathering point. This can be important to allow complex structures to "bottleneck" as choices would otherwise branch outward.
+
+> **Note** The term *branch and bottleneck* is often used to describe a common narrative pattern where a player is given multiple choices or paths collapsing to the same point or outcome. The end result of making any choice in the set (*weave* in ink) is the same "bottleneck."
+>
+> This allows players to *choose* how they want to approach an encounter or situation while also reducing the overall complexity of what a writer or programmer needs to create.
 
 For each "level" of a weave, we need the same number of hyphens. For example, if there are two asterisks, `**`, two hyphens, `--`, would be needed to gather the level.
 

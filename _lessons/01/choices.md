@@ -29,6 +29,16 @@ This is one line.
 
 When using choices, we are creating a *weave*.
 
+## Weaving Content
+
+A **weave** is one or more choices. It gets its name from the "weaving" of options.
+
+We often discuss interactive narratives as having "branching" paths. In ink, one of these forms of branching is using **weaves.**
+
+When we present choices, we are allowing a player to have influence over the the story itself.
+
+The presentation of these choices can be different than how it appears to writers and programmers.
+
 ## Source and Output
 
 ink is a programming language. This means the "source" or original content may not match the output.
@@ -73,7 +83,7 @@ The player sees choice labels, but bracketed selective text is removed from the 
 
 ## When to use this
 
-Use choices to let the player select a branch; use brackets when the choice label should not be repeated in the resulting prose.
+Use choices to let the player select a branch; use brackets when the choice label should not be repeated in the resulting prose. Weaves can be a powerful tool for allowing for branching paths in a story and allow a player to have influence over its progress.
 
 ## Lesson navigation
 

@@ -27,7 +27,7 @@ Before we can begin to create interactive stories, we need to review the fundame
 
 Across this chapter, we will review these core concepts and how others like **glue** and **selective output** can be used to allow authors to affect what a player sees for output.
 
-> **Note** If an interactive example does not load, you can view the [source code]({{ site.baseurl }}/_examples/chapter01/) directly. Use Tab and Enter keys to navigate choices in the interactive examples.
+> **Note** If an interactive example does not load, you can view the [source code]({{ site.baseurl }}/_examples/chapter01/) directly. Use Tab and Enter keys to navigate choices in the interactive examples using a keyboard.
 
 Let's begin with the most common concept in ink, **flow**.
 

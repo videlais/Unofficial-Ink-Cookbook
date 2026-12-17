@@ -9,7 +9,7 @@ There is also another type of text that can be added that helps with understandi
 
 > **Note** In programming terminology, a comment is some text that is included in code but is ignored when it is run.
 
-Comments in ink are added through using two forward slashes, `//`. Anything that follows the slashes until the next line is considered a comment. This also includes adding comments on lines after code as well. In later chapters, you'll see how comments help document complex logic and game state.
+Comments in ink are added through using two forward slashes, `//`. Anything that follows the slashes until the next line is considered a comment. This also includes adding comments on lines after code as well. In later chapters, you'll see how comments help explain complex lines of code.
 
 ### Code Example 1.11: Using Comments
 
