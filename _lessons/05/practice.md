@@ -1,46 +1,57 @@
 ---
-title: "Chapter 5 Practice"
+title: "Functions and reusable knots practice"
 layout: lesson
 ---
 
 ## Try It
 
-Use this small scene to practice conditional logic:
+Build a small village scene with a healer and a trader. Start with this story:
 
 ```ink
-VAR gold = 25
-VAR hasKey = false
-VAR room = "hall"
+VAR stamina = 6
 
--> Gate
+-> Village
 
-=== Gate ===
-You stand before a locked gate.
+=== Village ===
+You have {stamina} stamina.
 
-+ [Check your supplies]
-    You have {gold} gold. Key found: {hasKey}.
-    -> Gate
-* [Leave]
-    You walk away from the gate.
-    -> END
+* [Ask the healer how you look]
+    The healer says you look {describe_health(stamina)}.
+    -> Village
+* [Inspect a potion]
+    -> Describe_Item("potion", "blue") -> Village
+* [Leave the village] -> END
+
+=== function describe_health(value) ===
+{
+    - value >= 8:
+        ~ return "well rested"
+    - value >= 4:
+        ~ return "a little tired"
+    - else:
+        ~ return "exhausted"
+}
+
+=== Describe_Item(item, color) ===
+The {color} {item} smells of mint.
+->->
 ```
 
-Build on it with these objectives:
+Extend the story with these challenges:
 
-1. Add a choice that appears only when the player has at least 10 gold.
-2. Add a choice that requires both `hasKey` and another Boolean variable.
-3. Use a switch-style block to describe `"hall"`, `"garden"`, and `"cellar"`.
-4. Create an `Archive` knot and display different text on its first and later visits.
-5. Select an alternative, store it in a variable, and use that value in a later condition.
+- Add a function that takes a number and returns a new stamina value after resting. Use it to update `stamina`.
+- Add a random event with `RANDOM()` and test it with more than one `SEED_RANDOM()` value.
+- Use `TURNS()` or `TURNS_SINCE()` to make the healer's response change after the player has explored.
+- Add another call to `Describe_Item` with different arguments, and confirm the same knot can describe both items.
 
 ## Testing your story
 
-- Check each condition with both true and false values.
-- Make sure every choice group has at least one available option.
-- Confirm knot visit counts change after returning to a knot.
-- Test that a saved alternative is reused consistently.
+- Check the function with values from each of its conditional branches.
+- Try more than one random seed and confirm that a fixed seed is repeatable.
+- Test the reusable knot with different arguments.
+- Check that the story can leave the village and does not get stuck in a loop.
 
 ## Lesson navigation
 
-**Previous:** [Alternatives with variables]({{ site.baseurl }}/chapters/05/alternatives-with-variables/)  
+**Previous:** [Parameterized knots]({{ site.baseurl }}/chapters/05/parameterized-knots/)<br>
 **Chapter topics:** [Chapter 5 topic index]({{ site.baseurl }}/chapters/05/)

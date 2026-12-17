@@ -3,8 +3,6 @@ layout: page
 title: Accessibility Statement
 ---
 
-# Accessibility Statement
-
 The Unofficial Ink Cookbook is committed to providing an accessible learning experience for all readers.
 
 ## Standards Compliance

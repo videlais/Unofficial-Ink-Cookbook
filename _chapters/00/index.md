@@ -107,7 +107,7 @@ For notes, the following blockquote style will be used.
 
 For important information, the following blockquote style will be used.
 
-> **Important** Important callouts highlight critical information you should pay special attention to.
+> **Important** Important callouts highlight critical information you should pay special attention.
 
 For helpful suggestions and best practices, the following style will appear.
 
